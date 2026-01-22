@@ -1,0 +1,6 @@
+Output angles:
+Servo moves at angle: 42
+Servo moves at angle: -51
+Servo moves at angle: 0
+Servo moves at angle: 0
+Servo moves at angle: 62
